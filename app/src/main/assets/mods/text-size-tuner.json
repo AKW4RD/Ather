@@ -1,0 +1,4 @@
+{"id":"text-size-tuner","name":"Text Size Tuner","author":"Ather","version":"1.0",
+ "description":"Finer font scaling than the stock slider.",
+ "option":{"label":"Font scale","min":0.85,"max":1.5,"default":1.0,"unit":"x","decimals":2,"writeDecimals":2},
+ "actions":[{"ns":"system","key":"font_scale","value":"{value}","fallback":"1.0"}]}

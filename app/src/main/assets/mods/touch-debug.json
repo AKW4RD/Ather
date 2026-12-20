@@ -1,0 +1,5 @@
+{"id":"touch-debug","name":"Touch Debug","author":"Ather","version":"1.0",
+ "description":"Shows touch dots and the pointer-location overlay, handy when testing apps and games.",
+ "actions":[
+  {"ns":"system","key":"show_touches","value":"1","fallback":"0"},
+  {"ns":"system","key":"pointer_location","value":"1","fallback":"0"}]}

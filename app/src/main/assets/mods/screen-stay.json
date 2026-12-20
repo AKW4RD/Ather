@@ -1,0 +1,4 @@
+{"id":"screen-stay","name":"Screen Stay","author":"Ather","version":"1.0",
+ "description":"Sets how long the screen stays on before it times out.",
+ "option":{"label":"Timeout","min":15,"max":600,"default":60,"unit":" s","decimals":0,"writeDecimals":0,"scale":1000},
+ "actions":[{"ns":"system","key":"screen_off_timeout","value":"{value}","fallback":"60000"}]}

@@ -1,0 +1,5 @@
+{"id":"quiet-touch","name":"Quiet Touch","author":"Ather","version":"1.0",
+ "description":"Turns off touch vibration and touch sounds.",
+ "actions":[
+  {"ns":"system","key":"haptic_feedback_enabled","value":"0","fallback":"1"},
+  {"ns":"system","key":"sound_effects_enabled","value":"0","fallback":"1"}]}

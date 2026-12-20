@@ -1,0 +1,4 @@
+{"id":"press-timing","name":"Press Timing","author":"Ather","version":"1.0",
+ "description":"Changes the touch-and-hold delay. Needs the adb-granted permission.",
+ "option":{"label":"Hold delay","min":250,"max":1500,"default":400,"unit":" ms","decimals":0,"writeDecimals":0},
+ "actions":[{"ns":"secure","key":"long_press_timeout","value":"{value}","fallback":"400"}]}

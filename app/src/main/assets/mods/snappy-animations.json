@@ -1,0 +1,7 @@
+{"id":"snappy-animations","name":"Snappy Animations","author":"Ather","version":"1.0",
+ "description":"Scales window, transition and animator durations together. 0 turns animations off, 1.00 is the Android default.",
+ "option":{"label":"Animation scale","min":0,"max":2,"default":0.5,"unit":"x","decimals":2,"writeDecimals":2},
+ "actions":[
+  {"ns":"global","key":"window_animation_scale","value":"{value}","fallback":"1.0"},
+  {"ns":"global","key":"transition_animation_scale","value":"{value}","fallback":"1.0"},
+  {"ns":"global","key":"animator_duration_scale","value":"{value}","fallback":"1.0"}]}
